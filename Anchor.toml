@@ -1,0 +1,19 @@
+[toolchain]
+anchor_version = "0.30.1"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+ddpass = "DABmZLwFz58vxPSruSj1DDLjuMJzTPMbFCkWcgiD2bRC"
+
+[programs.devnet]
+ddpass = "DABmZLwFz58vxPSruSj1DDLjuMJzTPMbFCkWcgiD2bRC"
+
+[provider]
+cluster = "localnet"
+wallet = "keys/admin.json"
+
+[scripts]
+test = "node tests/flow.ts"
